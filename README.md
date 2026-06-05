@@ -8,6 +8,23 @@ O desafio tem duas frentes:
 
 ---
 
+## Clonando o repositório
+
+Este repositório utiliza **git submodules** para o backend e o frontend. Clone com a flag `--recurse-submodules` para baixar tudo de uma vez:
+
+```bash
+git clone --recurse-submodules https://github.com/queirozgabriel1498/desafio-tecnico-nectar.git
+cd desafio-tecnico-nectar
+```
+
+Se já clonou sem a flag, inicialize os submodules manualmente:
+
+```bash
+git submodule update --init --recursive
+```
+
+---
+
 ## Como rodar
 
 ### Pré-requisitos
